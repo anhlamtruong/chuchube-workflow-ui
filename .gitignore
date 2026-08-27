@@ -1,0 +1,5 @@
+# Local-only agent skills (kept out of the published repo)
+.github/skills/
+
+# macOS
+.DS_Store
