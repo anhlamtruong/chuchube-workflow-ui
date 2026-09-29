@@ -85,10 +85,15 @@ curl -fsSL https://workflow.chuchube.co/install.sh | bash
 > The one-line installer is the smoothest path on macOS. It installs the app with no security prompt to click through.
 
 > [!NOTE]
-> Prefer a file? Download the `.dmg` from the [latest release](https://github.com/anhlamtruong/chuchube-workflow-ui/releases/latest). The app isn't Apple-notarized yet, so a browser-downloaded `.dmg` shows a "could not verify" prompt the first time. Clear the quarantine flag once, then open it:
+> Prefer a file? Download the `.dmg` from the [latest release](https://github.com/anhlamtruong/chuchube-workflow-ui/releases/latest) and drag **Chuchube Workflow** into Applications. The app isn't Apple-notarized yet, so the first time you open a browser-downloaded copy macOS says it can't be opened. To allow it:
+> 1. Click **Done** in that dialog.
+> 2. Open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** (right-click → Open no longer works on macOS 15 and later).
+>
+> Or clear the flag once in Terminal, then open the app:
 > ```bash
-> xattr -cr "/Applications/AI Workflow Orchestrator.app"
+> /usr/bin/xattr -cr "/Applications/Chuchube Workflow.app"
 > ```
+> If nothing happens when you open it, an older copy may still be running: press Cmd+Option+Esc, force-quit "Chuchube Workflow" (or the older "AI Workflow Orchestrator"), then open it once and give it a minute to start.
 
 ### Windows
 
